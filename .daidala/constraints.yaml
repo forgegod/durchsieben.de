@@ -1,0 +1,8 @@
+schema: daidala.workflow-constraints/v1
+global:
+  - Preserve approved scope and repository instructions.
+phases:
+  implement:
+    - Add or update tests for changed behavior.
+  verify:
+    - Run the repository's documented verification.
